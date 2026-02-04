@@ -8,23 +8,16 @@ O objetivo é consolidar aprendizado prático, documentar evolução técnica e 
 Imersão focada no uso prático da linguagem Python, com ênfase em produtividade, automação e resolução de problemas reais.
 #### Conteúdos abordados:
 - Fundamentos e boas práticas em Python
-- Estruturas de dados (pandas)
-- Automação de tarefas (pyautogui)
-- Manipulação de arquivos
+- Estruturas de dados (pandas) - Aula 2 e 3
+- Automação de tarefas (pyautogui) - Aula 1
+- Machine Learning - Aula 3
+- Criação de um ChatBot - Aula 4
+- Manipulação de arquivos 
 - Projetos práticos aplicados ao mercado
 
-📁 Pasta: /imersao-python-hashtag
+📁 Pasta: /imersao python - Hashtag treinamentos
 
-### 📊 Imersão Dados — Alura
-Imersão voltada para análise de dados, explorando coleta, tratamento, visualização e interpretação de dados.
-#### Conteúdos abordados:
-- Python para dados
-- Pandas e NumPy
-- Limpeza e exploração de dados
-- Visualização com bibliotecas gráficas
-- Análise exploratória (EDA)
 
-📁 Pasta: /imersao-dados-alura
 
 ## 🎯 Objetivo do repositório
 - Centralizar estudos práticos
